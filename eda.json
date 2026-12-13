@@ -1,0 +1,184 @@
+{
+  "size": 5840,
+  "prices": [
+    {
+      "interval": "до 250 тыс.",
+      "count": 1596
+    },
+    {
+      "interval": "250–500 тыс.",
+      "count": 2013
+    },
+    {
+      "interval": "500–750 тыс.",
+      "count": 1321
+    },
+    {
+      "interval": "750 тыс.–1 млн",
+      "count": 490
+    },
+    {
+      "interval": "1–1,5 млн",
+      "count": 216
+    },
+    {
+      "interval": "1,5–2 млн",
+      "count": 107
+    },
+    {
+      "interval": "2–5 млн",
+      "count": 79
+    },
+    {
+      "interval": "более 5 млн",
+      "count": 18
+    }
+  ],
+  "years": [
+    {
+      "year": 1983,
+      "median": 300000.0,
+      "count": 1
+    },
+    {
+      "year": 1991,
+      "median": 55000.0,
+      "count": 1
+    },
+    {
+      "year": 1994,
+      "median": 99000.0,
+      "count": 3
+    },
+    {
+      "year": 1995,
+      "median": 160000.0,
+      "count": 1
+    },
+    {
+      "year": 1996,
+      "median": 42000.0,
+      "count": 3
+    },
+    {
+      "year": 1997,
+      "median": 58500.0,
+      "count": 10
+    },
+    {
+      "year": 1998,
+      "median": 58000.0,
+      "count": 9
+    },
+    {
+      "year": 1999,
+      "median": 70000.0,
+      "count": 12
+    },
+    {
+      "year": 2000,
+      "median": 86000.0,
+      "count": 19
+    },
+    {
+      "year": 2001,
+      "median": 45000.0,
+      "count": 7
+    },
+    {
+      "year": 2002,
+      "median": 78000.0,
+      "count": 22
+    },
+    {
+      "year": 2003,
+      "median": 70000.0,
+      "count": 38
+    },
+    {
+      "year": 2004,
+      "median": 85000.0,
+      "count": 48
+    },
+    {
+      "year": 2005,
+      "median": 105000.0,
+      "count": 80
+    },
+    {
+      "year": 2006,
+      "median": 135000.0,
+      "count": 100
+    },
+    {
+      "year": 2007,
+      "median": 150000.0,
+      "count": 155
+    },
+    {
+      "year": 2008,
+      "median": 175000.0,
+      "count": 179
+    },
+    {
+      "year": 2009,
+      "median": 180000.0,
+      "count": 196
+    },
+    {
+      "year": 2010,
+      "median": 225000.0,
+      "count": 322
+    },
+    {
+      "year": 2011,
+      "median": 254999.0,
+      "count": 461
+    },
+    {
+      "year": 2012,
+      "median": 300000.0,
+      "count": 507
+    },
+    {
+      "year": 2013,
+      "median": 399500.0,
+      "count": 478
+    },
+    {
+      "year": 2014,
+      "median": 455000.0,
+      "count": 480
+    },
+    {
+      "year": 2015,
+      "median": 525000.0,
+      "count": 568
+    },
+    {
+      "year": 2016,
+      "median": 550000.0,
+      "count": 596
+    },
+    {
+      "year": 2017,
+      "median": 620000.0,
+      "count": 666
+    },
+    {
+      "year": 2018,
+      "median": 700000.0,
+      "count": 522
+    },
+    {
+      "year": 2019,
+      "median": 700000.0,
+      "count": 298
+    },
+    {
+      "year": 2020,
+      "median": 579000.0,
+      "count": 58
+    }
+  ]
+}
